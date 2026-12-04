@@ -4,3 +4,5 @@ Capítulo 3: Repositorios remotos
 Aporte de la colaboradora Alexaury-17 en la rama develop.
 Me gustaria aprender a automatizar pruebas de software.
 Integracion final de aportes en la rama develop de frank-2103.
+Carrera: Ingeniería de Datos e Inteligencia Organizacional
+Expectativas de el curso: Espero aprender, entender y comprender las habilidades de desarrollador de paginas web, ya que me interesa bastante ese mundo y me gustaria formarme en todo eso.
